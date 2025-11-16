@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Rosé Essence | Perfumes e Indumentaria</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Open+Sans&display=swap"
+    rel="stylesheet"
+  />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+    body { font-family: "Open Sans", sans-serif; background-color: #fff0f5; color: #444; }
+
+    header {
+      background-color: #f06292; padding: 20px; color: white; text-align: center;
+    }
+
+    header h1 {
+      font-family: "Great Vibes", cursive; font-size: 3rem;
+    }
+
+    nav {
+      background-color: #f8bbd0;
+      display: flex; justify-content: center; gap: 30px;
+      padding: 15px; flex-wrap: wrap; position: sticky; top: 0; z-index: 1000;
+    }
+
+    nav a {
+      color: white; text-decoration: none; font-weight: bold; font-size: 1.1rem;
+      padding: 6px 10px; border-radius: 6px; transition: background-color 0.3s ease;
+    }
+
+    nav a:hover { background-color: #ec407a; }
+
+    section { padding: 40px 20px; max-width: 1200px; margin: auto; }
+
+    #inicio {
+      background-image: url("img/banner.jpg");
+      background-size: cover; background-position: center;
+      color: white; text-shadow: 2px 2px 4px #000;
+      text-align: center; padding: 120px 20px; border-radius: 10px;
+    }
+
+    #inicio h2 {
+      font-size: 3rem; font-family: "Great Vibes", cursive; margin-bottom: 10px;
+    }
+
+    #inicio p { font-size: 1.4rem; font-weight: 600; }
+
+    h2.section-title {
+      font-family: "Great Vibes", cursive; font-size: 2.5rem;
+      color: #f06292; text-align: center; margin-bottom: 25px;
+    }
+
+    .catalogo {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 25px;
+    }
+
+    .producto {
+      background-color: white; border-radius: 10px; overflow: hidden;
+      box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease;
+    }
+
+    .producto:hover { transform: scale(1.05); }
+
+    .producto img { width: 100%; height: 250px; object-fit: cover; }
+
+    .producto-info { padding: 15px; text-align: center; }
+
+    .producto-info h3 {
+      font-family: "Great Vibes", cursive; font-size: 1.5rem;
+      color: #f06292; margin-bottom: 8px;
+    }
+
+    .precio { color: #d4af37; font-weight: bold; font-size: 1.1rem; }
+
+    /* PROMOCIONES */
+    #promociones {
+      background-color: #fff0f5; border-radius: 10px;
+      padding: 30px 20px; max-width: 900px;
+      margin: 40px auto; box-shadow: 0 0 15px rgba(240, 128, 176, 0.3);
+      text-align: center;
+    }
+
+    .promo-item {
+      background: #fce4ec; margin: 15px auto; padding: 15px 20px;
+      border-radius: 15px; font-weight: 700; color: #c2185b;
+      font-size: 1.3rem; max-width: 500px;
+      box-shadow: 0 2px 6px rgba(194, 24, 91, 0.3);
+    }
+
+    /* CARRUSEL */
+    .carousel {
+      max-width: 900px; margin: 40px auto; position: relative;
+      border-radius: 10px; overflow: hidden;
+      box-shadow: 0 0 15px rgba(240, 128, 176, 0.4);
+    }
+
+    .carousel img {
+      width: 100%; height: 400px; object-fit: cover; display: none;
+    }
+
+    .carousel img.active { display: block; }
+
+    .carousel-controls {
+      position: absolute; top: 50%; width: 100%;
+      display: flex; justify-content: space-between;
+      transform: translateY(-50%); padding: 0 15px;
+    }
+
+    .carousel-controls button {
+      background-color: rgba(255, 105, 180, 0.7);
+      border: none; color: white; font-size: 2rem;
+      cursor: pointer; padding: 5px 15px; border-radius: 50%;
+      transition: background-color 0.3s ease; user-select: none;
+    }
+
+    .carousel-controls button:hover {
+      background-color: #f06292;
+    }
+
+    footer {
+      background-color: #f8bbd0; color: white;
+      text-align: center; padding: 20px; margin-top: 40px;
+    }
+
+    .redes a {
+      margin: 0 12px; color: white; text-decoration: none;
+      font-size: 1.7rem; transition: color 0.3s ease;
+    }
+
+    .redes a:hover { color: #d4af37; }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <h1>Rosé Essence</h1>
+    <p>Perfumes que enamoran</p>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#promociones">Promociones</a>
+    <a href="#catalogo">Catálogo Perfumes</a>
+    <a href="#indumentaria">Indumentaria</a>
+    <a href="#nosotras">Sobre Nosotras</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+  <section id="inicio">
+    <h2>Bienvenida a Rosé Essence</h2>
+    <p>Descubrí fragancias únicas para cada ocasión</p>
+  </section>
+
+  <!-- CARRUSEL -->
+  <section class="carousel">
+    <img src="img/carrusel1.jpg" class="active" alt="Perfume Rosé Bloom">
+    <img src="img/carrusel2.jpg" alt="Velvet Noir">
+    <img src="img/carrusel3.jpg" alt="Citrus Charm">
+    <img src="img/carrusel4.jpg" alt="Indumentaria Rosé Essence">
+    <img src="img/carrusel5.jpg" alt="Evento Rosé Essence">
+
+    <div class="carousel-controls">
+      <button id="prev">&#10094;</button>
+      <button id="next">&#10095;</button>
+    </div>
+  </section>
+
+  <!-- PROMOCIONES -->
+  <section id="promociones">
+    <h2>Promociones y Hot Sale</h2>
+    <div class="promo-item">🔥 Hot Sale: 25% OFF en toda la línea Velvet Noir hasta el 31/10</div>
+    <div class="promo-item">🎉 15% de descuento en compras mayores a $15.000</div>
+    <div class="promo-item">🎁 Envío gratis a partir de $10.000</div>
+  </section>
+
+  <!-- CATÁLOGO PERFUMES -->
+  <section id="catalogo">
+    <h2 class="section-title">Catálogo de Perfumes</h2>
+    <div class="catalogo">
+
+      <div class="producto">
+        <img src="img/perfume1.jpg" alt="Rosé Bloom">
+        <div class="producto-info">
+          <h3>Rosé Bloom</h3>
+          <p>Notas florales y dulces, ideal para el día.</p>
+          <p class="precio">$8.500</p>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="img/perfume2.jpg" alt="Velvet Noir">
+        <div class="producto-info">
+          <h3>Velvet Noir</h3>
+          <p>Aroma intenso y elegante.</p>
+          <p class="precio">$9.900</p>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="img/perfume3.jpg" alt="Citrus Charm">
+        <div class="producto-info">
+          <h3>Citrus Charm</h3>
+          <p>Fresco y vibrante.</p>
+          <p class="precio">$7.800</p>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="img/perfume4.jpg" alt="Midnight Jasmine">
+        <div class="producto-info">
+          <h3>Midnight Jasmine</h3>
+          <p>Elegante con toques de jazmín.</p>
+          <p class="precio">$10.200</p>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="img/perfume5.jpg" alt="Vanilla Dream">
+        <div class="producto-info">
+          <h3>Vanilla Dream</h3>
+          <p>Dulce y cálido.</p>
+          <p class="precio">$8.900</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- INDUMENTARIA -->
+  <section id="indumentaria">
+    <h2 class="section-title">Indumentaria Rosé Essence</h2>
+    <div class="catalogo">
+
+      <div class="producto">
+        <img src="img/indumentaria1.jpg" alt="Remera Rosé Essence">
+        <div class="producto-info">
+          <h3>Remera Rosé Essence</h3>
+          <p>Algodón suave con logo delicado.</p>
+          <p class="precio">$5.500</p>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="img/indumentaria2.jpg" alt="Buzo Rosé">
+        <div class="producto-info">
+          <h3>Buzo Rosé</h3>
+          <p>Cómodo y elegante.</p>
+          <p class="precio">$8.300</p>
+        </div>
+      </div>
+
+      <div class="producto">
+        <img src="img/indumentaria3.jpg" alt="Gorra Rosé Essence">
+        <div class="producto-info">
+          <h3>Gorra Rosé Essence</h3>
+          <p>Con bordado dorado.</p>
+          <p class="precio">$3.200</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- NOSOTRAS -->
+  <section id="nosotras">
+    <h2 class="section-title">Nuestra historia</h2>
+    <p style="max-width: 600px; margin: auto; padding-top: 20px; font-size: 1.1rem;">
+      Rosé Essence nació del deseo de capturar emociones en fragancias únicas.
+      Inspiradas en la elegancia y la feminidad, creamos perfumes artesanales que cuentan historias.
+    </p>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto">
+    <h2 class="section-title">Contáctanos</h2>
+    <form>
+      <input type="text" placeholder="Nombre completo" required />
+      <input type="email" placeholder="Correo electrónico" required />
+      <textarea rows="5" placeholder="Escribinos tu consulta..."></textarea>
+      <input type="submit" value="Enviar mensaje" />
+    </form>
+  </section>
+
+  <footer>
+    <p>© 2025 Rosé Essence. Todos los derechos reservados.</p>
+    <div class="redes">
+      <a href="#" target="_blank">🌸</a>
+      <a href="#" target="_blank">💖</a>
+      <a href="#" target="_blank">🐦</a>
+    </div>
+  </footer>
+
+  <script>
+    const images = document.querySelectorAll(".carousel img");
+    const prev = document.getElementById("prev");
+    const next = document.getElementById("next");
+    let index = 0;
+
+    function show(i) {
+      images.forEach((img, n) => img.classList.toggle("active", n === i));
+    }
+
+    prev.onclick = () => {
+      index = index === 0 ? images.length - 1 : index - 1;
+      show(index);
+    };
+
+    next.onclick = () => {
+      index = index === images.length - 1 ? 0 : index + 1;
+      show(index);
+    };
+
+    setInterval(() => {
+      index = index === images.length - 1 ? 0 : index + 1;
+      show(index);
+    }, 5000);
+  </script>
+
+</body>
+</html>
